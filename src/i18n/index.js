@@ -11,6 +11,7 @@ const messages = {
       name: 'Ledihas',
       role: 'Desarrollador Fullstack',
       clickForMore: 'Haz clic para más información',
+      bio: 'Apuntemos alto, que el limite sea la meta...',
     },
     profile: {
       title: 'Perfil',

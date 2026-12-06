@@ -30,6 +30,7 @@
       <img src="@/assets/avatar.png" :alt="$t('header.name')" class="cv-avatar" />
       <div class="cv-info">
         <h1 class="cv-name">{{ $t('header.name') }}</h1>
+        <h2> {{ $t('header.bio') }} </h2>
         <p @click="toggleContent" class="cv-role" tabindex="0" @keypress.enter="toggleContent">
           {{ $t('header.role') }} {{ show ? '' : `(${$t('header.clickForMore')})` }}
         </p>
@@ -870,6 +871,11 @@ export default {
   border: 4px solid #C9A882;
   box-shadow: 0 0 20px rgba(201, 168, 130, 0.7), 0 0 40px rgba(201, 168, 130, 0.4);
   transition: all 0.3s ease;
+}
+
+h2 {
+  font-family: cursive;
+  font-size: small;
 }
 
 .cv-avatar:hover {
